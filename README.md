@@ -19,7 +19,7 @@ This **AI Sentiment Analysis Dashboard** is a sophisticated web application that
 
 ## 🚀 Live Demo
 
-**[Try the Live Application →](https://jatingoyal14.github.io/AI-Sentiment-Ananlysis-Dashboard/)**
+**[Try the Live Application →](https://jatingoyal.me/SmartContentAnalyzer-Generator/)**
 
 
 ## 🛠️ Technical Stack
