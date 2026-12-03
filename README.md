@@ -1,6 +1,6 @@
 # 🤖 AI Sentiment Analysis Dashboard
 
-> **A comprehensive, interactive web application demonstrating advanced AI/ML capabilities perfect for final year CSE students and technical interviews.**
+> **A comprehensive, interactive web application demonstrating advanced AI/ML capabilities.**
 
 ## 🎯 Project Overview
 
